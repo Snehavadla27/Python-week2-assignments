@@ -1,0 +1,7 @@
+{
+    "student_name": "Ananya",
+    "roll_number": 104,
+    "department": "Computer Science",
+    "skills": ["Python", "SQL", "Git"],
+    "is_graduated": false
+}
